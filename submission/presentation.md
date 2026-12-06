@@ -20,7 +20,7 @@ Challenge: SNH-AI-03
 
 Memory needs update decisions
 
-A retrieved fact can be correct for yesterday or another context and still be wrong for this query
+For students, placement teams and organizational assistants: stale or mis-scoped facts cause wrong decisions
 
 Source: SNH-AI-03, official AI track; fictional MemoryMesh demonstration
 
@@ -84,9 +84,9 @@ Built during the event: ingestion, evidence validation, memory decisions, persis
 
 ## Slide 4
 
-Four operations preserve the evidence
+AI proposes evidence; code resolves memory
 
-Newer information changes active memory only when its authority, intent and overlap justify it
+Generative NLP: local Qwen selects verbatim spans; deterministic code validates and resolves the claims
 
 Source: relations.classify and resolver.resolve; operation and lifecycle tests
 
@@ -218,7 +218,7 @@ Expected value: fewer stale or mis-scoped answers in organizational assistants
 
 Source: local browser demonstration; no measured production impact
 
-What the jury can verify
+Differentiators shown in the demo
 
 A correction changes only its role
 
@@ -294,7 +294,7 @@ Fictional notices, 33 frozen queries, separate unscored probes
 
 Training / fine-tuning
 
-None; pretrained inference
+None; training time is not applicable
 
 Query API elapsed
 
@@ -304,9 +304,9 @@ Embedding / vector DB
 
 None; indexed SQLite and a lexical baseline
 
-Agent / multimodal
+RAG / agents / multimodal
 
-No agent or multimodal component; local text pipeline
+None; validated extraction and deterministic retrieval
 
 23 passing tests. AI-assisted development disclosed. Optional model: Qwen Research license.
 
