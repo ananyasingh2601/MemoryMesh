@@ -1,0 +1,2 @@
+# Preserve the exact tested fixture and artifact bytes on every platform.
+* -text
