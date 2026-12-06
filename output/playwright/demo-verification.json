@@ -1,0 +1,73 @@
+{
+  "duration_seconds": 174.2,
+  "chapters": [
+    {
+      "seconds": 2.7105960674285887,
+      "text": "MemoryMesh: conflict-aware AI memory. Fictional placement notices demonstrate the engine. This recording uses the labeled offline parser."
+    },
+    {
+      "seconds": 10.882596067428588,
+      "text": "Data Analyst gets 7.0 from correction B. The original and unverified forward remain inspectable."
+    },
+    {
+      "seconds": 21.04159606742859,
+      "text": "The source inspector exposes the original notice, validated evidence and the MODIFY decision."
+    },
+    {
+      "seconds": 31.20759606742859,
+      "text": "Cloud Ops still uses 7.5. A role-specific correction changes only its overlapping scope."
+    },
+    {
+      "seconds": 41.373596067428586,
+      "text": "Historical replay: on 2 December, the original 7.5 rule applies. History is preserved."
+    },
+    {
+      "seconds": 55.52375229454041,
+      "text": "Add a genuinely new fictional source: LIVE-DEC06 changes Cloud Ops to 7.05 from 5 December."
+    },
+    {
+      "seconds": 65.6077522945404,
+      "text": "Preview validates the exact value, scope and time. The offline mode is explicit. Nothing is saved until commit."
+    },
+    {
+      "seconds": 75.6787522945404,
+      "text": "Commit appends the source and a scoped graph modification in SQLite."
+    },
+    {
+      "seconds": 82.9377522945404,
+      "text": "The new query resolves to 7.05 and cites LIVE-DEC06. The demonstration changes persistent state."
+    },
+    {
+      "seconds": 97.33499669837951,
+      "text": "Two clocks: effective on 4 December, known by 4 December. The later-learned correction is excluded."
+    },
+    {
+      "seconds": 107.43699669837952,
+      "text": "Only the knowledge cutoff moves to 5 December. The same effective date now resolves to 7.2."
+    },
+    {
+      "seconds": 117.59799669837952,
+      "text": "The cohort exception resolves to 6.8 only in its scope and with its prerequisite satisfied."
+    },
+    {
+      "seconds": 127.78399669837953,
+      "text": "Two trusted sources disagree. The engine abstains and shows both quotes instead of choosing the newest."
+    },
+    {
+      "seconds": 139.87399669837953,
+      "text": "Frozen synthetic benchmark: 33/33 exact for MemoryMesh, 25/33 for latest trusted. All four variants share the same inputs."
+    },
+    {
+      "seconds": 149.89599669837952,
+      "text": "These are developer-designed synthetic cases, not production accuracy. Model probes are separate from query-only timings."
+    },
+    {
+      "seconds": 159.9409966983795,
+      "text": "Limits: two placement policy dimensions, bounded model prose and simulated issuer trust. Source, tests and measured artifacts accompany the submission."
+    }
+  ],
+  "mode": "offline template",
+  "errors": [],
+  "notice": "LIVE-DEC06",
+  "database": "isolated submission review"
+}

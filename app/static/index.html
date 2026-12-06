@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>MemoryMesh · Contextual memory workbench</title>
+  <link rel="icon" href="/static/mark.svg?v=5">
+  <link rel="stylesheet" href="/static/style.css?v=5">
+  <link rel="stylesheet" href="/static/theme.css?v=6">
+  <script type="module" src="/static/workbench.js?v=5"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast">
+  <div class="mast-inner">
+    <a href="#overview" class="brand">
+      <svg width="29" height="29" viewBox="0 0 29 29" aria-hidden="true"><path d="M6 6h17v17H6zM6 6l17 17M23 6 6 23" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 4h4v4H4zm17 0h4v4h-4zM4 21h4v4H4zm17 0h4v4h-4zM12.5 12.5h4v4h-4z" fill="currentColor"/></svg>
+      <span>MemoryMesh</span>
+    </a>
+    <nav aria-label="Workspace">
+      <a href="#overview">Overview</a><a href="#workbench">Workbench</a><a href="#ingest">Ingest</a><a href="#ledger">Memory ledger</a><a href="#evaluation">Evaluation</a>
+    </nav>
+    <div class="environment"><span>Synthetic data</span><span id="runtime">Checking local engine</span></div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <p id="global-error" class="feedback" role="alert" hidden></p>
+  <section id="overview" data-page>
+    <div class="intro-grid">
+      <div class="intro-copy">
+        <p class="intro-kicker">Conflict-aware AI memory</p>
+        <h1>Memory changes.<br>Keep the evidence.</h1>
+        <p class="intro-description">When facts change, the history still matters. Find what applies now, what applied then, and the source behind every decision.</p>
+        <div class="intro-actions"><a class="button light-button" href="#workbench">Open workbench <span aria-hidden="true">↗</span></a><a class="intro-link" href="#evaluation">Explore the evaluation <span aria-hidden="true">↗</span></a></div>
+        <p class="intro-note">A local research prototype · SNH-AI-03</p>
+      </div>
+      <section class="live-card" aria-label="Live policy example">
+        <div class="live-card-heading"><h2>One policy. Different contexts.</h2><span class="live-label">Live query</span></div>
+        <p class="muted">Northstar Example Systems · fictional dataset</p>
+        <div class="role-switch" aria-label="Example role"><button type="button" data-overview-role="Data Analyst" aria-pressed="true">Data Analyst</button><button type="button" data-overview-role="Cloud Ops" aria-pressed="false">Cloud Ops</button></div>
+        <div id="overview-result" aria-live="polite"><p class="muted">Loading the source-backed example…</p></div>
+        <p id="overview-error" class="feedback" role="alert"></p>
+        <button type="button" id="overview-retry" hidden>Retry example</button>
+        <button type="button" class="live-open" id="open-example" disabled>Inspect this decision <span aria-hidden="true">↗</span></button>
+      </section>
+    </div>
+    <div class="overview-grid">
+      <section class="panel memory-principles">
+        <div class="section-heading"><div><p class="section-kicker">Beyond storing and retrieving</p><h2>A place for every change.</h2></div><span class="section-number" aria-hidden="true">01—04</span></div>
+        <div class="operation-grid">
+          <article><span class="operation-number">01</span><h3>Replace</h3><p>Apply an authorized correction. Preserve the original record.</p></article>
+          <article><span class="operation-number">02</span><h3>Modify</h3><p>Change only the affected role, scope or time interval.</p></article>
+          <article><span class="operation-number">03</span><h3>Coexist</h3><p>Keep independent facts that apply in different contexts.</p></article>
+          <article><span class="operation-number">04</span><h3>Reject</h3><p>Retain unverified information for audit, outside active memory.</p></article>
+        </div>
+        <div class="principles-note"><span class="note-mark" aria-hidden="true">!</span><p>When authoritative sources disagree, the engine asks for review and shows both sides.</p></div>
+      </section>
+      <section class="panel workspace-summary" aria-label="Local workspace summary">
+        <div class="section-heading"><div><p class="section-kicker">Your local workspace</p><h2>The evidence stays with you.</h2></div></div>
+        <div id="overview-inventory"><p class="muted">Reading the local ledger…</p></div>
+        <a href="#ledger" class="ledger-link">Inspect the memory ledger <span aria-hidden="true">↗</span></a>
+      </section>
+    </div>
+    <section class="overview-footnote"><h2>Built to be questioned.</h2><p>The placement workbench is a fictional demonstration of a reusable memory engine. Explore its sources, replay its history, and check the measured limitations.</p><a href="#ingest">Bring a new notice <span aria-hidden="true">↗</span></a></section>
+  </section>
+  <section id="workbench" data-page hidden>
+    <div class="page-head">
+      <div><p class="eyebrow">Placement policy workbench</p><h1>Which rule applies?</h1><p>Find the applicable rule. Trace the evidence. Explore what changed.</p></div>
+      <div class="catalog-clock"><span>Knowledge snapshot</span><time id="snapshot"></time></div>
+    </div>
+    <section class="panel composer" aria-label="Query context">
+      <div class="section-heading"><div><h2>Query context</h2><p class="muted">Choose who the rule is for and when it applies.</p></div><details class="scenario-picker"><summary>Try a scenario</summary><div class="examples" id="examples"><span>Populate the fields, then resolve.</span></div></details></div>
+      <form id="query-form">
+        <div class="fields primary-fields">
+          <label class="wide">Employer<select name="subject" required></select></label>
+          <label>Role<select name="role"></select></label>
+          <label>Branch<select name="branch"></select></label>
+          <label>Cohort<select name="batch"></select></label>
+          <label>Policy<select name="predicate"><option value="min_cgpa">Minimum CGPA</option><option value="application_mode">Application mode</option></select></label>
+        </div>
+        <div class="query-actions">
+          <div class="fields clock-fields">
+            <label>Effective date<input name="effective_at" type="date" aria-describedby="effective-help"><small id="effective-help">When the rule applies</small></label>
+            <label>Known by<input name="known_at" type="date" aria-describedby="known-help"><small id="known-help">What the ledger knew at 23:59 IST</small></label>
+          </div>
+          <div class="action-row">
+            <button type="button" id="compare" disabled title="Resolve one context, edit the fields, then compare">Compare edited context</button>
+            <button type="submit" class="primary">Resolve memory</button>
+          </div>
+        </div>
+        <p id="context-hint" class="meta" role="status" hidden>Context changed. Resolve or compare to update the result below.</p>
+      </form>
+    </section>
+    <p id="query-status" class="feedback" role="status"></p>
+    <p id="query-error" class="feedback" role="alert"></p>
+    <div id="comparison"></div>
+    <div id="workspace" class="work-grid" hidden>
+      <section class="panel result" aria-label="Rule and evidence" id="result"></section>
+      <section class="panel inspector" aria-label="Memory graph" id="graph"></section>
+    </div>
+  </section>
+
+  <section id="ingest" data-page hidden>
+    <div class="page-head"><div><p class="eyebrow">Grow the memory</p><h1>Ingest a notice</h1><p>Extract a claim, verify its evidence, then commit it to the ledger.</p></div></div>
+    <div class="split">
+      <form class="panel padded" id="ingest-form">
+        <div class="section-heading"><div><h2>Source notice</h2><p class="muted">Start with a fictional notice or a supported example.</p></div></div>
+        <div class="examples"><button type="button" id="load-template">Load offline template</button><button type="button" id="load-prose">Load prose example</button></div>
+        <label>Raw fictional notice<textarea name="raw_text" maxlength="8000" rows="15" required></textarea></label>
+        <div class="fields ingest-fields">
+          <label>Fictional issuer<select name="issuer" required></select></label>
+          <label>Extraction mode<select name="mode"><option value="template">Offline template parser</option><option value="ollama">Local model (Ollama)</option></select></label>
+          <label>Issued date (IST)<input name="issued_at" type="date" required></label>
+          <label>Learned date (IST)<input name="known_at" type="date" required></label>
+        </div>
+        <p class="muted">Issuer selection simulates trusted registry metadata. Date-only records start at midnight IST.</p>
+        <button type="submit" class="primary">Preview extraction</button>
+        <p role="status" id="ingest-status" class="feedback"></p>
+        <p role="alert" id="ingest-error" class="feedback"></p>
+      </form>
+      <section class="panel padded" id="preview" aria-label="Extraction preview" aria-live="polite"><h2>Extraction preview</h2><p class="muted">Preview a notice to inspect its claim and evidence.</p></section>
+    </div>
+  </section>
+
+  <section id="ledger" data-page hidden>
+    <div class="page-head"><div><p class="eyebrow">The audit trail</p><h1>Memory ledger</h1><p>Every notice preserved. Every claim open to inspection.</p></div></div>
+    <div class="panel padded">
+      <form id="ledger-form" class="filter"><label>Filter records<input name="term" type="search" placeholder="Employer, issuer or notice text" maxlength="100"></label><button type="submit">Search ledger</button></form>
+      <div id="ledger-results"></div>
+    </div>
+    <section class="panel padded details-panel" id="ledger-detail" aria-label="Source record" hidden></section>
+  </section>
+
+  <section id="evaluation" data-page hidden>
+    <div class="page-head"><div><p class="eyebrow">Measured, not estimated</p><h1>Resolver evaluation</h1><p>Compare the memory engine against baselines on the same frozen cases.</p></div></div>
+    <div id="evaluation-results" class="panel padded"></div>
+  </section>
+</main>
+<footer><span>Meridian Institute · fictional research dataset</span><span>Placement results are informational.</span></footer>
+</body>
+</html>

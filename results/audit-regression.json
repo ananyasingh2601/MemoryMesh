@@ -1,0 +1,15 @@
+{
+  "frozen_queries": 33,
+  "predictions_verified": 132,
+  "exact_counts": {
+    "lexical": 15,
+    "latest": 23,
+    "latest_authorized": 25,
+    "memorymesh": 33
+  },
+  "fixture_sha256": {
+    "inputs": "1296e30a9e5c1c73c603279e9e6d306334159bb0ffcd21f1029f95486c00d033",
+    "gold": "f3b2dfde3503d5c9c799210ed77429b20aaa885c5c86a7431aa2b860ee9eac16"
+  },
+  "timing": "Previous measured timings retained; this is a prediction regression check."
+}

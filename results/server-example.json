@@ -1,0 +1,94 @@
+{
+  "scope": "Unscored authored adapter; not accepted by placement HTTP ingestion",
+  "operations": [
+    "COEXIST",
+    "REPLACE",
+    "MODIFY",
+    "REJECT",
+    "CONFLICT"
+  ],
+  "checks": [
+    {
+      "case": "current_version",
+      "status": "RESOLVED",
+      "value": "3.12",
+      "support": [
+        "B"
+      ],
+      "effective_at": "2026-12-04",
+      "known_at": "2026-12-04"
+    },
+    {
+      "case": "historical_version",
+      "status": "RESOLVED",
+      "value": "3.10",
+      "support": [
+        "A"
+      ],
+      "effective_at": "2026-12-02",
+      "known_at": "2026-12-04"
+    },
+    {
+      "case": "before_migration_was_learned",
+      "status": "RESOLVED",
+      "value": "3.10",
+      "support": [
+        "A"
+      ],
+      "effective_at": "2026-12-04",
+      "known_at": "2026-12-03"
+    },
+    {
+      "case": "production_unchanged",
+      "status": "RESOLVED",
+      "value": "3.12",
+      "support": [
+        "B"
+      ],
+      "effective_at": "2026-12-05",
+      "known_at": "2026-12-05"
+    },
+    {
+      "case": "staging_modified",
+      "status": "RESOLVED",
+      "value": "3.13",
+      "support": [
+        "C"
+      ],
+      "effective_at": "2026-12-05",
+      "known_at": "2026-12-05"
+    },
+    {
+      "case": "unverified_does_not_replace",
+      "status": "RESOLVED",
+      "value": "3.12",
+      "support": [
+        "B"
+      ],
+      "effective_at": "2026-12-05",
+      "known_at": "2026-12-05"
+    },
+    {
+      "case": "unresolved_official_conflict",
+      "status": "CONFLICT",
+      "value": null,
+      "support": [
+        "B",
+        "D"
+      ],
+      "effective_at": "2026-12-05",
+      "known_at": "2026-12-05"
+    },
+    {
+      "case": "history_after_restart",
+      "status": "RESOLVED",
+      "value": "3.10",
+      "support": [
+        "A"
+      ],
+      "effective_at": "2026-12-02",
+      "known_at": "2026-12-04"
+    }
+  ],
+  "passed": 8
+}

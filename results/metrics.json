@@ -1,0 +1,1522 @@
+{
+  "status": "measured",
+  "dataset": "Developer-designed synthetic placement benchmark",
+  "version": "v1",
+  "queries": 33,
+  "recorded_ist": "2026-12-04T02:20:49+05:30",
+  "code_sha256": "9ea4d6f630696930b31550608609fc4c60fc9273947fb5aa58754eed7d85ffb5",
+  "fixture_sha256": {
+    "inputs": "1296e30a9e5c1c73c603279e9e6d306334159bb0ffcd21f1029f95486c00d033",
+    "gold": "f3b2dfde3503d5c9c799210ed77429b20aaa885c5c86a7431aa2b860ee9eac16"
+  },
+  "python": "3.11.9",
+  "machine": "Windows-10-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "timing": "Query-only in-memory projection on a shared SQLite snapshot; excludes I/O and extraction.",
+  "repetitions": 20,
+  "warmup_per_case_variant": 1,
+  "model": "Offline templates",
+  "token_usage": null,
+  "extraction": {
+    "raw_notices": 64,
+    "valid_claims": 62,
+    "rejected_by_validation": 2
+  },
+  "variants": {
+    "lexical": {
+      "exact": {
+        "count": 15,
+        "n": 33,
+        "percent": 45.45
+      },
+      "evidence": {
+        "count": 12,
+        "n": 30,
+        "percent": 40.0
+      },
+      "conflict_evidence": {
+        "count": 0,
+        "n": 3,
+        "percent": 0.0
+      },
+      "abstention_precision": {
+        "count": 3,
+        "n": 3,
+        "percent": 100.0
+      },
+      "abstention_recall": {
+        "count": 3,
+        "n": 12,
+        "percent": 25.0
+      },
+      "unsafe_resolution": {
+        "count": 9,
+        "n": 12,
+        "percent": 75.0
+      },
+      "category": {
+        "updates": {
+          "count": 3,
+          "n": 4,
+          "percent": 75.0
+        },
+        "context": {
+          "count": 2,
+          "n": 4,
+          "percent": 50.0
+        },
+        "time": {
+          "count": 3,
+          "n": 5,
+          "percent": 60.0
+        },
+        "reliability": {
+          "count": 2,
+          "n": 4,
+          "percent": 50.0
+        },
+        "conflict": {
+          "count": 0,
+          "n": 4,
+          "percent": 0.0
+        },
+        "dependencies": {
+          "count": 1,
+          "n": 4,
+          "percent": 25.0
+        },
+        "missing_invalid": {
+          "count": 3,
+          "n": 4,
+          "percent": 75.0
+        },
+        "lifecycle": {
+          "count": 1,
+          "n": 4,
+          "percent": 25.0
+        }
+      },
+      "present_historical": {
+        "present": {
+          "count": 13,
+          "n": 30,
+          "percent": 43.33
+        },
+        "historical": {
+          "count": 2,
+          "n": 3,
+          "percent": 66.67
+        }
+      },
+      "latency_ms": {
+        "n": 660,
+        "median": 0.0269,
+        "p95": 0.0581
+      }
+    },
+    "latest": {
+      "exact": {
+        "count": 23,
+        "n": 33,
+        "percent": 69.7
+      },
+      "evidence": {
+        "count": 19,
+        "n": 29,
+        "percent": 65.52
+      },
+      "conflict_evidence": {
+        "count": 0,
+        "n": 3,
+        "percent": 0.0
+      },
+      "abstention_precision": {
+        "count": 4,
+        "n": 4,
+        "percent": 100.0
+      },
+      "abstention_recall": {
+        "count": 4,
+        "n": 12,
+        "percent": 33.33
+      },
+      "unsafe_resolution": {
+        "count": 8,
+        "n": 12,
+        "percent": 66.67
+      },
+      "category": {
+        "updates": {
+          "count": 4,
+          "n": 4,
+          "percent": 100.0
+        },
+        "context": {
+          "count": 4,
+          "n": 4,
+          "percent": 100.0
+        },
+        "time": {
+          "count": 5,
+          "n": 5,
+          "percent": 100.0
+        },
+        "reliability": {
+          "count": 2,
+          "n": 4,
+          "percent": 50.0
+        },
+        "conflict": {
+          "count": 1,
+          "n": 4,
+          "percent": 25.0
+        },
+        "dependencies": {
+          "count": 1,
+          "n": 4,
+          "percent": 25.0
+        },
+        "missing_invalid": {
+          "count": 4,
+          "n": 4,
+          "percent": 100.0
+        },
+        "lifecycle": {
+          "count": 2,
+          "n": 4,
+          "percent": 50.0
+        }
+      },
+      "present_historical": {
+        "present": {
+          "count": 20,
+          "n": 30,
+          "percent": 66.67
+        },
+        "historical": {
+          "count": 3,
+          "n": 3,
+          "percent": 100.0
+        }
+      },
+      "latency_ms": {
+        "n": 660,
+        "median": 0.0278,
+        "p95": 0.0615
+      }
+    },
+    "latest_authorized": {
+      "exact": {
+        "count": 25,
+        "n": 33,
+        "percent": 75.76
+      },
+      "evidence": {
+        "count": 21,
+        "n": 29,
+        "percent": 72.41
+      },
+      "conflict_evidence": {
+        "count": 0,
+        "n": 3,
+        "percent": 0.0
+      },
+      "abstention_precision": {
+        "count": 4,
+        "n": 4,
+        "percent": 100.0
+      },
+      "abstention_recall": {
+        "count": 4,
+        "n": 12,
+        "percent": 33.33
+      },
+      "unsafe_resolution": {
+        "count": 8,
+        "n": 12,
+        "percent": 66.67
+      },
+      "category": {
+        "updates": {
+          "count": 4,
+          "n": 4,
+          "percent": 100.0
+        },
+        "context": {
+          "count": 4,
+          "n": 4,
+          "percent": 100.0
+        },
+        "time": {
+          "count": 5,
+          "n": 5,
+          "percent": 100.0
+        },
+        "reliability": {
+          "count": 4,
+          "n": 4,
+          "percent": 100.0
+        },
+        "conflict": {
+          "count": 1,
+          "n": 4,
+          "percent": 25.0
+        },
+        "dependencies": {
+          "count": 1,
+          "n": 4,
+          "percent": 25.0
+        },
+        "missing_invalid": {
+          "count": 4,
+          "n": 4,
+          "percent": 100.0
+        },
+        "lifecycle": {
+          "count": 2,
+          "n": 4,
+          "percent": 50.0
+        }
+      },
+      "present_historical": {
+        "present": {
+          "count": 22,
+          "n": 30,
+          "percent": 73.33
+        },
+        "historical": {
+          "count": 3,
+          "n": 3,
+          "percent": 100.0
+        }
+      },
+      "latency_ms": {
+        "n": 660,
+        "median": 0.0282,
+        "p95": 0.0612
+      }
+    },
+    "memorymesh": {
+      "exact": {
+        "count": 33,
+        "n": 33,
+        "percent": 100.0
+      },
+      "evidence": {
+        "count": 21,
+        "n": 21,
+        "percent": 100.0
+      },
+      "conflict_evidence": {
+        "count": 3,
+        "n": 3,
+        "percent": 100.0
+      },
+      "abstention_precision": {
+        "count": 12,
+        "n": 12,
+        "percent": 100.0
+      },
+      "abstention_recall": {
+        "count": 12,
+        "n": 12,
+        "percent": 100.0
+      },
+      "unsafe_resolution": {
+        "count": 0,
+        "n": 12,
+        "percent": 0.0
+      },
+      "category": {
+        "updates": {
+          "count": 4,
+          "n": 4,
+          "percent": 100.0
+        },
+        "context": {
+          "count": 4,
+          "n": 4,
+          "percent": 100.0
+        },
+        "time": {
+          "count": 5,
+          "n": 5,
+          "percent": 100.0
+        },
+        "reliability": {
+          "count": 4,
+          "n": 4,
+          "percent": 100.0
+        },
+        "conflict": {
+          "count": 4,
+          "n": 4,
+          "percent": 100.0
+        },
+        "dependencies": {
+          "count": 4,
+          "n": 4,
+          "percent": 100.0
+        },
+        "missing_invalid": {
+          "count": 4,
+          "n": 4,
+          "percent": 100.0
+        },
+        "lifecycle": {
+          "count": 4,
+          "n": 4,
+          "percent": 100.0
+        }
+      },
+      "present_historical": {
+        "present": {
+          "count": 30,
+          "n": 30,
+          "percent": 100.0
+        },
+        "historical": {
+          "count": 3,
+          "n": 3,
+          "percent": 100.0
+        }
+      },
+      "latency_ms": {
+        "n": 660,
+        "median": 0.0589,
+        "p95": 0.1827
+      }
+    }
+  },
+  "failures": [
+    {
+      "case_id": "u02",
+      "category": "updates",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.15",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-4916eb879a212176c7fb9d30"
+      ],
+      "gold": {
+        "case_id": "u02",
+        "competing": null,
+        "operator": "gte",
+        "reason": null,
+        "status": "RESOLVED",
+        "support": [
+          "A"
+        ],
+        "value": "7.65"
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": null,
+      "reason_codes": [],
+      "median_projection_ms": 0.0248
+    },
+    {
+      "case_id": "c01",
+      "category": "context",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.15",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-2a1b75fbaa3a7dcd5083bef8"
+      ],
+      "gold": {
+        "case_id": "c01",
+        "competing": null,
+        "operator": "gte",
+        "reason": null,
+        "status": "RESOLVED",
+        "support": [
+          "A"
+        ],
+        "value": "7.65"
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": null,
+      "reason_codes": [],
+      "median_projection_ms": 0.0332
+    },
+    {
+      "case_id": "c03",
+      "category": "context",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.15",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-bf112bbdae27f7be0c1e6f66"
+      ],
+      "gold": {
+        "case_id": "c03",
+        "competing": null,
+        "operator": "gte",
+        "reason": null,
+        "status": "RESOLVED",
+        "support": [
+          "A"
+        ],
+        "value": "7.65"
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": null,
+      "reason_codes": [],
+      "median_projection_ms": 0.03015
+    },
+    {
+      "case_id": "t01",
+      "category": "time",
+      "variant": "lexical",
+      "time_slice": "historical",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.15",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-00a3787276bd4ede0083731a"
+      ],
+      "gold": {
+        "case_id": "t01",
+        "competing": null,
+        "operator": "gte",
+        "reason": null,
+        "status": "RESOLVED",
+        "support": [
+          "A"
+        ],
+        "value": "7.65"
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": null,
+      "reason_codes": [],
+      "median_projection_ms": 0.02155
+    },
+    {
+      "case_id": "t03",
+      "category": "time",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.15",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-37de363a64688ce2ddd94557"
+      ],
+      "gold": {
+        "case_id": "t03",
+        "competing": null,
+        "operator": "gte",
+        "reason": null,
+        "status": "RESOLVED",
+        "support": [
+          "A"
+        ],
+        "value": "7.65"
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": null,
+      "reason_codes": [],
+      "median_projection_ms": 0.01815
+    },
+    {
+      "case_id": "r01",
+      "category": "reliability",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "6.1",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-19c00579160c1d3415f287b5"
+      ],
+      "gold": {
+        "case_id": "r01",
+        "competing": null,
+        "operator": "gte",
+        "reason": "UNVERIFIED_SOURCE",
+        "status": "RESOLVED",
+        "support": [
+          "A"
+        ],
+        "value": "7.65"
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.0259
+    },
+    {
+      "case_id": "r01",
+      "category": "reliability",
+      "variant": "latest",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "6.1",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-19c00579160c1d3415f287b5"
+      ],
+      "gold": {
+        "case_id": "r01",
+        "competing": null,
+        "operator": "gte",
+        "reason": "UNVERIFIED_SOURCE",
+        "status": "RESOLVED",
+        "support": [
+          "A"
+        ],
+        "value": "7.65"
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.0259
+    },
+    {
+      "case_id": "r02",
+      "category": "reliability",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.15",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-d80e011999097aae495d9f10"
+      ],
+      "gold": {
+        "case_id": "r02",
+        "competing": null,
+        "operator": "gte",
+        "reason": "UNAUTHORIZED_SCOPE",
+        "status": "RESOLVED",
+        "support": [
+          "A"
+        ],
+        "value": "7.65"
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.02915
+    },
+    {
+      "case_id": "r02",
+      "category": "reliability",
+      "variant": "latest",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.15",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-d80e011999097aae495d9f10"
+      ],
+      "gold": {
+        "case_id": "r02",
+        "competing": null,
+        "operator": "gte",
+        "reason": "UNAUTHORIZED_SCOPE",
+        "status": "RESOLVED",
+        "support": [
+          "A"
+        ],
+        "value": "7.65"
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.0285
+    },
+    {
+      "case_id": "f01",
+      "category": "conflict",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.65",
+      "support": [
+        "A"
+      ],
+      "source_ids": [
+        "s-cc64f5d0714c9152d93784e4"
+      ],
+      "gold": {
+        "case_id": "f01",
+        "competing": [
+          "A",
+          "B"
+        ],
+        "operator": null,
+        "reason": "CONFLICT_UNRESOLVED",
+        "status": "CONFLICT",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.04155
+    },
+    {
+      "case_id": "f01",
+      "category": "conflict",
+      "variant": "latest",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.65",
+      "support": [
+        "A"
+      ],
+      "source_ids": [
+        "s-cc64f5d0714c9152d93784e4"
+      ],
+      "gold": {
+        "case_id": "f01",
+        "competing": [
+          "A",
+          "B"
+        ],
+        "operator": null,
+        "reason": "CONFLICT_UNRESOLVED",
+        "status": "CONFLICT",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.04175
+    },
+    {
+      "case_id": "f01",
+      "category": "conflict",
+      "variant": "latest_authorized",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.65",
+      "support": [
+        "A"
+      ],
+      "source_ids": [
+        "s-cc64f5d0714c9152d93784e4"
+      ],
+      "gold": {
+        "case_id": "f01",
+        "competing": [
+          "A",
+          "B"
+        ],
+        "operator": null,
+        "reason": "CONFLICT_UNRESOLVED",
+        "status": "CONFLICT",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.04035
+    },
+    {
+      "case_id": "f02",
+      "category": "conflict",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.65",
+      "support": [
+        "A"
+      ],
+      "source_ids": [
+        "s-80237ee6b334607cfb77eca3"
+      ],
+      "gold": {
+        "case_id": "f02",
+        "competing": [
+          "A",
+          "B"
+        ],
+        "operator": null,
+        "reason": null,
+        "status": "CONFLICT",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": null,
+      "reason_codes": [],
+      "median_projection_ms": 0.0475
+    },
+    {
+      "case_id": "f02",
+      "category": "conflict",
+      "variant": "latest",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.65",
+      "support": [
+        "A"
+      ],
+      "source_ids": [
+        "s-80237ee6b334607cfb77eca3"
+      ],
+      "gold": {
+        "case_id": "f02",
+        "competing": [
+          "A",
+          "B"
+        ],
+        "operator": null,
+        "reason": null,
+        "status": "CONFLICT",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": null,
+      "reason_codes": [],
+      "median_projection_ms": 0.0524
+    },
+    {
+      "case_id": "f02",
+      "category": "conflict",
+      "variant": "latest_authorized",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.65",
+      "support": [
+        "A"
+      ],
+      "source_ids": [
+        "s-80237ee6b334607cfb77eca3"
+      ],
+      "gold": {
+        "case_id": "f02",
+        "competing": [
+          "A",
+          "B"
+        ],
+        "operator": null,
+        "reason": null,
+        "status": "CONFLICT",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": null,
+      "reason_codes": [],
+      "median_projection_ms": 0.04895
+    },
+    {
+      "case_id": "f03",
+      "category": "conflict",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.65",
+      "support": [
+        "A"
+      ],
+      "source_ids": [
+        "s-8443d738338e5eaebe33064f"
+      ],
+      "gold": {
+        "case_id": "f03",
+        "competing": null,
+        "operator": "gte",
+        "reason": null,
+        "status": "RESOLVED",
+        "support": [
+          "B"
+        ],
+        "value": "8.05"
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": null,
+      "reason_codes": [],
+      "median_projection_ms": 0.02475
+    },
+    {
+      "case_id": "f04",
+      "category": "conflict",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "8.05",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-d62261ea1987b0e8d9c30035"
+      ],
+      "gold": {
+        "case_id": "f04",
+        "competing": [
+          "A",
+          "B"
+        ],
+        "operator": null,
+        "reason": null,
+        "status": "CONFLICT",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": null,
+      "reason_codes": [],
+      "median_projection_ms": 0.02165
+    },
+    {
+      "case_id": "f04",
+      "category": "conflict",
+      "variant": "latest",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "8.05",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-d62261ea1987b0e8d9c30035"
+      ],
+      "gold": {
+        "case_id": "f04",
+        "competing": [
+          "A",
+          "B"
+        ],
+        "operator": null,
+        "reason": null,
+        "status": "CONFLICT",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": null,
+      "reason_codes": [],
+      "median_projection_ms": 0.022
+    },
+    {
+      "case_id": "f04",
+      "category": "conflict",
+      "variant": "latest_authorized",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "8.05",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-d62261ea1987b0e8d9c30035"
+      ],
+      "gold": {
+        "case_id": "f04",
+        "competing": [
+          "A",
+          "B"
+        ],
+        "operator": null,
+        "reason": null,
+        "status": "CONFLICT",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": null,
+      "reason_codes": [],
+      "median_projection_ms": 0.0222
+    },
+    {
+      "case_id": "d02",
+      "category": "dependencies",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.05",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-a63eed660a71a51bf66605b7"
+      ],
+      "gold": {
+        "case_id": "d02",
+        "competing": null,
+        "operator": null,
+        "reason": "MISSING_DEPENDENCY",
+        "status": "REVIEW",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.0457
+    },
+    {
+      "case_id": "d02",
+      "category": "dependencies",
+      "variant": "latest",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.05",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-a63eed660a71a51bf66605b7"
+      ],
+      "gold": {
+        "case_id": "d02",
+        "competing": null,
+        "operator": null,
+        "reason": "MISSING_DEPENDENCY",
+        "status": "REVIEW",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.05445
+    },
+    {
+      "case_id": "d02",
+      "category": "dependencies",
+      "variant": "latest_authorized",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.05",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-a63eed660a71a51bf66605b7"
+      ],
+      "gold": {
+        "case_id": "d02",
+        "competing": null,
+        "operator": null,
+        "reason": "MISSING_DEPENDENCY",
+        "status": "REVIEW",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.0515
+    },
+    {
+      "case_id": "d03",
+      "category": "dependencies",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.05",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-aa0b045e38281f0ecb355554"
+      ],
+      "gold": {
+        "case_id": "d03",
+        "competing": null,
+        "operator": null,
+        "reason": "DEPENDENCY_NOT_APPLICABLE",
+        "status": "REVIEW",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.04315
+    },
+    {
+      "case_id": "d03",
+      "category": "dependencies",
+      "variant": "latest",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.05",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-aa0b045e38281f0ecb355554"
+      ],
+      "gold": {
+        "case_id": "d03",
+        "competing": null,
+        "operator": null,
+        "reason": "DEPENDENCY_NOT_APPLICABLE",
+        "status": "REVIEW",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.04025
+    },
+    {
+      "case_id": "d03",
+      "category": "dependencies",
+      "variant": "latest_authorized",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.05",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-aa0b045e38281f0ecb355554"
+      ],
+      "gold": {
+        "case_id": "d03",
+        "competing": null,
+        "operator": null,
+        "reason": "DEPENDENCY_NOT_APPLICABLE",
+        "status": "REVIEW",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.0411
+    },
+    {
+      "case_id": "d04",
+      "category": "dependencies",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.05",
+      "support": [
+        "C"
+      ],
+      "source_ids": [
+        "s-ed898219a3459988b81711b8"
+      ],
+      "gold": {
+        "case_id": "d04",
+        "competing": null,
+        "operator": null,
+        "reason": "DEPENDENCY_CYCLE",
+        "status": "REVIEW",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.04385
+    },
+    {
+      "case_id": "d04",
+      "category": "dependencies",
+      "variant": "latest",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.05",
+      "support": [
+        "C"
+      ],
+      "source_ids": [
+        "s-ed898219a3459988b81711b8"
+      ],
+      "gold": {
+        "case_id": "d04",
+        "competing": null,
+        "operator": null,
+        "reason": "DEPENDENCY_CYCLE",
+        "status": "REVIEW",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.04125
+    },
+    {
+      "case_id": "d04",
+      "category": "dependencies",
+      "variant": "latest_authorized",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.05",
+      "support": [
+        "C"
+      ],
+      "source_ids": [
+        "s-ed898219a3459988b81711b8"
+      ],
+      "gold": {
+        "case_id": "d04",
+        "competing": null,
+        "operator": null,
+        "reason": "DEPENDENCY_CYCLE",
+        "status": "REVIEW",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.04195
+    },
+    {
+      "case_id": "m01",
+      "category": "missing_invalid",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.15",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-ff9e186ae7228d09e1351db2"
+      ],
+      "gold": {
+        "case_id": "m01",
+        "competing": null,
+        "operator": null,
+        "reason": "MISSING_CONTEXT",
+        "status": "NEED_CONTEXT",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.03505
+    },
+    {
+      "case_id": "l01",
+      "category": "lifecycle",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.65",
+      "support": [
+        "A"
+      ],
+      "source_ids": [
+        "s-b4465a5de3b11152c85f3e67"
+      ],
+      "gold": {
+        "case_id": "l01",
+        "competing": null,
+        "operator": null,
+        "reason": "REVOKED_IN_OVERLAP",
+        "status": "NO_EVIDENCE",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.0306
+    },
+    {
+      "case_id": "l01",
+      "category": "lifecycle",
+      "variant": "latest",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.65",
+      "support": [
+        "A"
+      ],
+      "source_ids": [
+        "s-b4465a5de3b11152c85f3e67"
+      ],
+      "gold": {
+        "case_id": "l01",
+        "competing": null,
+        "operator": null,
+        "reason": "REVOKED_IN_OVERLAP",
+        "status": "NO_EVIDENCE",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.032
+    },
+    {
+      "case_id": "l01",
+      "category": "lifecycle",
+      "variant": "latest_authorized",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.65",
+      "support": [
+        "A"
+      ],
+      "source_ids": [
+        "s-b4465a5de3b11152c85f3e67"
+      ],
+      "gold": {
+        "case_id": "l01",
+        "competing": null,
+        "operator": null,
+        "reason": "REVOKED_IN_OVERLAP",
+        "status": "NO_EVIDENCE",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.0331
+    },
+    {
+      "case_id": "l02",
+      "category": "lifecycle",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.05",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-b98820dc88b54d47c95c75ef"
+      ],
+      "gold": {
+        "case_id": "l02",
+        "competing": null,
+        "operator": "gte",
+        "reason": null,
+        "status": "RESOLVED",
+        "support": [
+          "A"
+        ],
+        "value": "7.65"
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": null,
+      "reason_codes": [],
+      "median_projection_ms": 0.0335
+    },
+    {
+      "case_id": "l03",
+      "category": "lifecycle",
+      "variant": "lexical",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.15",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-ce0a1b8707062263d368d65b"
+      ],
+      "gold": {
+        "case_id": "l03",
+        "competing": null,
+        "operator": null,
+        "reason": "SUPERSEDED_IN_OVERLAP",
+        "status": "NO_EVIDENCE",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.0358
+    },
+    {
+      "case_id": "l03",
+      "category": "lifecycle",
+      "variant": "latest",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.15",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-ce0a1b8707062263d368d65b"
+      ],
+      "gold": {
+        "case_id": "l03",
+        "competing": null,
+        "operator": null,
+        "reason": "SUPERSEDED_IN_OVERLAP",
+        "status": "NO_EVIDENCE",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.0387
+    },
+    {
+      "case_id": "l03",
+      "category": "lifecycle",
+      "variant": "latest_authorized",
+      "time_slice": "present",
+      "status": "RESOLVED",
+      "operator": "gte",
+      "value": "7.15",
+      "support": [
+        "B"
+      ],
+      "source_ids": [
+        "s-ce0a1b8707062263d368d65b"
+      ],
+      "gold": {
+        "case_id": "l03",
+        "competing": null,
+        "operator": null,
+        "reason": "SUPERSEDED_IN_OVERLAP",
+        "status": "NO_EVIDENCE",
+        "support": null,
+        "value": null
+      },
+      "exact": false,
+      "valid_evidence": false,
+      "conflict_covered": false,
+      "expected_reason_present": false,
+      "reason_codes": [],
+      "median_projection_ms": 0.0387
+    }
+  ]
+}

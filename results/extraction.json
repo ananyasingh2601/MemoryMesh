@@ -1,0 +1,91 @@
+{
+  "recorded_ist": "2026-12-04T02:17:37+05:30",
+  "extraction": [
+    {
+      "case": "unseen_correction",
+      "http": 200,
+      "raw_notice": "Placement bulletin\nNotice GEN-S for Northstar Example Systems (cycle 2027).\nApplies to Cloud Ops; branches ALL; batches ALL.\nStarts on 2026-12-05 with no end date.\nCandidates need at least 7.2 CGPA.\nThis corrects notice A.",
+      "expected_value": "7.2",
+      "observed_value": "7.2",
+      "validated": true,
+      "operation": "MODIFY",
+      "usage": {
+        "input_tokens": 188,
+        "output_tokens": 102,
+        "elapsed_ms": 33158.97
+      },
+      "model": "qwen2.5:3b",
+      "api_elapsed_ms": 33167.84,
+      "error": null
+    },
+    {
+      "case": "unseen_assertion",
+      "http": 200,
+      "raw_notice": "Placement bulletin\nNotice GEN-N for Northstar Example Systems (cycle 2027).\nApplies to Software Engineer; branches ECE; batches 2028.\nEffective from 2026-12-06 through the day before 2026-12-20.\nA CGPA of at least 8.15 is required.\nThis is a new rule.",
+      "expected_value": "8.15",
+      "observed_value": "8.15",
+      "validated": true,
+      "operation": "CONFLICT",
+      "usage": {
+        "input_tokens": 206,
+        "output_tokens": 120,
+        "elapsed_ms": 27228.59
+      },
+      "model": "qwen2.5:3b",
+      "api_elapsed_ms": 27236.9,
+      "error": null
+    },
+    {
+      "case": "ambiguous_date",
+      "http": 200,
+      "raw_notice": "Placement bulletin\nNotice GEN-X for Northstar Example Systems (cycle 2027).\nApplies to Data Analyst; branches CSE; batches 2027.\nStarts around the end of next week.\nThe minimum CGPA is 6.25.\nThis is a new rule.",
+      "expected_value": null,
+      "observed_value": null,
+      "validated": true,
+      "operation": null,
+      "usage": {
+        "input_tokens": 182,
+        "output_tokens": 97,
+        "elapsed_ms": 19156.87
+      },
+      "model": "qwen2.5:3b",
+      "api_elapsed_ms": 19163.87,
+      "error": "Unsupported or ambiguous dates sentence"
+    }
+  ],
+  "extraction_checks_passed": 3,
+  "query_examples": [
+    {
+      "case": "analyst_current",
+      "status": "RESOLVED",
+      "value": "7",
+      "in_process_http_ms": 61.18,
+      "server_ms": 16.238,
+      "model_calls": 0
+    },
+    {
+      "case": "cloud_after_correction",
+      "status": "RESOLVED",
+      "value": "7.2",
+      "in_process_http_ms": 43.43,
+      "server_ms": 9.641,
+      "model_calls": 0
+    },
+    {
+      "case": "analyst_historical",
+      "status": "RESOLVED",
+      "value": "7.5",
+      "in_process_http_ms": 34.16,
+      "server_ms": 10.486,
+      "model_calls": 0
+    }
+  ],
+  "model_allocation": [
+    {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "size": 2164166490,
+      "size_vram": 0
+    }
+  ]
+}

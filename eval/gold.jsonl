@@ -1,0 +1,33 @@
+{"case_id": "u01", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["B"], "value": "7.15"}
+{"case_id": "u02", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["A"], "value": "7.65"}
+{"case_id": "u03", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["B"], "value": "7.15"}
+{"case_id": "u04", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["B"], "value": "7.15"}
+{"case_id": "c01", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["A"], "value": "7.65"}
+{"case_id": "c02", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["B"], "value": "7.15"}
+{"case_id": "c03", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["A"], "value": "7.65"}
+{"case_id": "c04", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["A"], "value": "7.65"}
+{"case_id": "t01", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["A"], "value": "7.65"}
+{"case_id": "t02", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["B"], "value": "7.15"}
+{"case_id": "t03", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["A"], "value": "7.65"}
+{"case_id": "t04-before", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["A"], "value": "7.65"}
+{"case_id": "t04-after", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["B"], "value": "7.15"}
+{"case_id": "r01", "competing": null, "operator": "gte", "reason": "UNVERIFIED_SOURCE", "status": "RESOLVED", "support": ["A"], "value": "7.65"}
+{"case_id": "r02", "competing": null, "operator": "gte", "reason": "UNAUTHORIZED_SCOPE", "status": "RESOLVED", "support": ["A"], "value": "7.65"}
+{"case_id": "r03", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["A"], "value": "7.65"}
+{"case_id": "r04", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["A", "B"], "value": "7.65"}
+{"case_id": "f01", "competing": ["A", "B"], "operator": null, "reason": "CONFLICT_UNRESOLVED", "status": "CONFLICT", "support": null, "value": null}
+{"case_id": "f02", "competing": ["A", "B"], "operator": null, "reason": null, "status": "CONFLICT", "support": null, "value": null}
+{"case_id": "f03", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["B"], "value": "8.05"}
+{"case_id": "f04", "competing": ["A", "B"], "operator": null, "reason": null, "status": "CONFLICT", "support": null, "value": null}
+{"case_id": "d01", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["B"], "value": "7.05"}
+{"case_id": "d02", "competing": null, "operator": null, "reason": "MISSING_DEPENDENCY", "status": "REVIEW", "support": null, "value": null}
+{"case_id": "d03", "competing": null, "operator": null, "reason": "DEPENDENCY_NOT_APPLICABLE", "status": "REVIEW", "support": null, "value": null}
+{"case_id": "d04", "competing": null, "operator": null, "reason": "DEPENDENCY_CYCLE", "status": "REVIEW", "support": null, "value": null}
+{"case_id": "m01", "competing": null, "operator": null, "reason": "MISSING_CONTEXT", "status": "NEED_CONTEXT", "support": null, "value": null}
+{"case_id": "m02", "competing": null, "operator": null, "reason": null, "status": "NO_EVIDENCE", "support": null, "value": null}
+{"case_id": "m03", "competing": null, "operator": null, "reason": null, "status": "NO_EVIDENCE", "support": null, "value": null}
+{"case_id": "m04", "competing": null, "operator": null, "reason": null, "status": "NO_EVIDENCE", "support": null, "value": null}
+{"case_id": "l01", "competing": null, "operator": null, "reason": "REVOKED_IN_OVERLAP", "status": "NO_EVIDENCE", "support": null, "value": null}
+{"case_id": "l02", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["A"], "value": "7.65"}
+{"case_id": "l03", "competing": null, "operator": null, "reason": "SUPERSEDED_IN_OVERLAP", "status": "NO_EVIDENCE", "support": null, "value": null}
+{"case_id": "l04", "competing": null, "operator": "gte", "reason": null, "status": "RESOLVED", "support": ["A"], "value": "7.65"}

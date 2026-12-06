@@ -1,0 +1,48 @@
+{
+  "fixture_id": "unscored-notice-corrections-v1",
+  "scored": false,
+  "basis": "User-supplied paraphrase of placement-office corrections; names, dates, original reference numbers, role/cycle/cohort scopes and Trillium prior cutoff are invented. No archive or model call is required.",
+  "normalization": "For Query.cgpa, precision is at most three decimal places. Strictly above 8.0 is represented as minimum 8.001 on that grid. No general strict-operator support is claimed. Deadlines remain source context, not policy validity or queryable deadlines.",
+  "notices": [
+    {
+      "key": "dovetail_original",
+      "request": {
+        "raw_text": "Notice: 013\nEmployer: Dovetail Example Systems\nCycle: 2027\nRoles: ALL\nBranches: CSE, EEE\nBatches: 2027\nEffective: 2026-12-01\nUntil: OPEN\nPolicy: min_cgpa\nValue: 8.001\nAction: assert\nTarget: NONE\nRequires: NONE\nContext: Fictionalized original wording: CGPA strictly above 8.0. On the supported three-decimal CGPA grid this is a minimum of 8.001. Application deadline: 2026-12-04 17:00 IST (source context only).",
+        "issuer": "office",
+        "issued_at": "2026-12-01",
+        "known_at": "2026-12-01",
+        "mode": "template"
+      }
+    },
+    {
+      "key": "trillium_original",
+      "request": {
+        "raw_text": "Notice: 013\nEmployer: Trillium Example Works\nCycle: 2027\nRoles: ALL\nBranches: EEE\nBatches: 2027\nEffective: 2026-12-01\nUntil: OPEN\nPolicy: min_cgpa\nValue: 7.5\nAction: assert\nTarget: NONE\nRequires: NONE\nContext: Invented prior cutoff and scope for this smoke test; not a claim about the historical notice.",
+        "issuer": "office",
+        "issued_at": "2026-12-01",
+        "known_at": "2026-12-01",
+        "mode": "template"
+      }
+    },
+    {
+      "key": "dovetail_correction",
+      "request": {
+        "raw_text": "Notice: 014\nEmployer: Dovetail Example Systems\nCycle: 2027\nRoles: ALL\nBranches: CSE, EEE\nBatches: 2027\nEffective: 2026-12-03\nUntil: OPEN\nPolicy: min_cgpa\nValue: 6.5\nAction: correct\nTarget: 013\nRequires: NONE\nContext: Application deadline revised to 2026-12-06 17:00 IST (source context only; not a structured deadline claim).",
+        "issuer": "office",
+        "issued_at": "2026-12-03",
+        "known_at": "2026-12-03",
+        "mode": "template"
+      }
+    },
+    {
+      "key": "trillium_correction",
+      "request": {
+        "raw_text": "Notice: 014\nEmployer: Trillium Example Works\nCycle: 2027\nRoles: ALL\nBranches: EEE\nBatches: 2027\nEffective: 2026-12-03\nUntil: OPEN\nPolicy: min_cgpa\nValue: 7\nAction: correct\nTarget: 013\nRequires: NONE\nContext: Fictionalized branch-specific correction. The published notice number is intentionally the same as another employer correction.",
+        "issuer": "office",
+        "issued_at": "2026-12-03",
+        "known_at": "2026-12-03",
+        "mode": "template"
+      }
+    }
+  ]
+}

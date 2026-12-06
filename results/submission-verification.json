@@ -1,0 +1,87 @@
+{
+  "review_date_ist": "2026-12-06",
+  "scope": "Local readiness verification; no publication or submission",
+  "clean_environment": {
+    "python": "3.11.9",
+    "locked_dependencies": 22,
+    "pytest": {
+      "passed": 23,
+      "warnings": 1,
+      "warning": "Starlette AnyIO deprecation"
+    },
+    "commands": [
+      "uv pip sync requirements.lock.txt --python .venv/Scripts/python.exe",
+      ".venv/Scripts/python -m pytest -q",
+      ".venv/Scripts/python -m scripts.verify_frozen",
+      ".venv/Scripts/python -m scripts.server_memory_example"
+    ],
+    "http": {
+      "root_status": 200,
+      "health": {
+        "status": "ready",
+        "mode": "offline template",
+        "ollama_available": false,
+        "model": "qwen2.5:3b"
+      },
+      "query_status": "RESOLVED",
+      "query_value": "7",
+      "selected_refs": [
+        "B"
+      ]
+    }
+  },
+  "frozen_regression": {
+    "frozen_queries": 33,
+    "predictions_verified": 132,
+    "exact_counts": {
+      "lexical": 15,
+      "latest": 23,
+      "latest_authorized": 25,
+      "memorymesh": 33
+    },
+    "fixture_sha256": {
+      "inputs": "1296e30a9e5c1c73c603279e9e6d306334159bb0ffcd21f1029f95486c00d033",
+      "gold": "f3b2dfde3503d5c9c799210ed77429b20aaa885c5c86a7431aa2b860ee9eac16"
+    },
+    "timing": "Previous measured timings retained; this is a prediction regression check."
+  },
+  "server_example_checks": 8,
+  "presentation": {
+    "slides": 10,
+    "notes": 10,
+    "package_findings": 0,
+    "layout_findings": 0,
+    "first_party_reimport": "passed",
+    "visual_review": "per-slide renders and sampled PDF pages",
+    "pdf": "Static rendered pages; editable counterpart is PPTX",
+    "native_powerpoint_application_test": false
+  },
+  "video": {
+    "duration_seconds": 174.2,
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1440,
+        "height": 1020
+      }
+    ],
+    "full_decode": "passed",
+    "audio": "none; captioned",
+    "uncaught_page_errors": 0,
+    "mode": "offline template",
+    "database": "isolated QA"
+  },
+  "limits": [
+    "Bounded extraction and two public placement predicates",
+    "Simulated issuer registry, not authenticated source identity",
+    "Developer-designed synthetic benchmark, not external validation",
+    "Server example is an authored normalized adapter",
+    "Local model unavailable during current audit; earlier probes separately dated"
+  ],
+  "remaining": [
+    "Participant review and private contact fields",
+    "Authorized sharing and link access checks",
+    "Explicit submission authorization",
+    "Exact deadline hour unverified"
+  ]
+}

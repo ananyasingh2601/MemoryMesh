@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+var/
+*.sqlite*
+.playwright-cli/
+
+# Local visual research; not a product asset or licensed redistribution
+output/design-reference/
+
+# Local personalized delivery exports and recording intermediates
+submission/prepared/
+output/playwright/*.webm
+output/playwright/*-result.txt
